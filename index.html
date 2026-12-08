@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DukaanPro</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b2e5e">
+<link rel="icon" href="icon-192.png">
+</head>
+<body>
+<header class="top"><h1 id="title">DukaanPro</h1><button id="lang" onclick="toggleLang()">हिं</button></header>
+<nav id="nav" class="nav"></nav>
+<main id="app"></main>
+<div id="modal"></div><div id="toasts"></div><div id="print"></div>
+<script src="script.js"></script>
+<script>if("serviceWorker"in navigator&&location.protocol!=="file:")navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>
